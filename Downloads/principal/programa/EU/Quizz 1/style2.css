@@ -1,0 +1,51 @@
+body{
+    background-color: #504b38;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background-color: #b9b28a;
+    margin: 1rem;
+    padding: 1rem;
+    border: 3px #ebe5c2 solid;
+    border-radius: 7px;
+    
+}
+h2{
+    text-align: center;
+    
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border: #504b38 3px solid;
+    text-align: center;
+}
+td{
+    background-color: #d3ca95;
+    padding: 0.5rem;
+}
+th{
+    padding: 1rem;
+    background-color: #928c69;
+}
+.mensagem{
+    background-color: #504b38; 
+    color: #ebe5c2;
+    border: #928c69 3px solid;
+    border-radius: 5px;
+}
+
+button{
+    background-color: #b9b28a;
+    margin: 4rem;
+    padding: 1rem;
+    border: 3px #ebe5c2 solid;
+    border-radius: 7px;
+    font-size: large;
+}
+.botao{
+    text-align: center;
+}
+a{
+    color: #504b38;
+}
